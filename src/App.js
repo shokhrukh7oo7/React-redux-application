@@ -4,7 +4,7 @@ import Navbar from "./components/navbar/navbar";
 
 const App = () => {
   return (
-    <div>
+    <div className="container">
       <Navbar />
       <Routes>
         <Route path="/" element={<Main />} />
