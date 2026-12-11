@@ -34,8 +34,12 @@ html {
 }
 
 body.light {
-  --color-black: #eee;
-  --color-second-black: #ffffff;
+  --color-black: #ffffff;
+  --color-second-black: #f6f7f9;
+}
+
+body.light .navbar-wrapper {
+  border-color: #f6f7f9;
 }
 
 body {
