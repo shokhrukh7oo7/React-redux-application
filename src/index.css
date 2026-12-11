@@ -2,6 +2,7 @@
 :root {
   /* main colors */
   --color-black: #09090b;
+  --color-second-black: #141418;
   --color-purple-neon: #a855f7;
   --color-white: #ffffff;
   --color-gray: #71717a;
@@ -32,8 +33,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+body.light {
+  --color-black: #eee;
+  --color-second-black: #ffffff;
+}
+
 body {
-  min-height: 100vh;
+  /* min-height: 100vh; */
   background-color: var(--color-black);
   color: var(--color-white);
   font-family:
@@ -43,6 +49,8 @@ body {
     "Segoe UI",
     Roboto,
     sans-serif;
+
+  font-family: "Courier New", Courier, monospace;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;

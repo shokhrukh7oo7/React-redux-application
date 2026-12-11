@@ -6,6 +6,7 @@ const App = () => {
   return (
     <div className="container">
       <Navbar />
+
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/login" element={<Login />} />
