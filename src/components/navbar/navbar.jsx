@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Link, NavLink } from "react-router-dom";
 import useTheme from "../../hooks/useTheme";
 import "./navbar.css";
@@ -11,6 +11,9 @@ const Navbar = () => {
   const { theme, toggleTheme } = useTheme();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const menuRef = useRef(null);
+  const burgerRef = useRef(null);
+
   const handleMenuToggle = () => {
     setMenuOpen((prev) => !prev);
   };
@@ -18,6 +21,34 @@ const Navbar = () => {
   const handleCloseMenu = () => {
     setMenuOpen(false);
   };
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const handleClickOutside = (e) => {
+      const clickedOutsideMenu = !menuRef.current?.contains(e.target);
+      const clickedOutsideBurger = !menuRef.current?.contains(e.target);
+
+      if (clickedOutsideMenu && clickedOutsideBurger) {
+        setMenuOpen(false);
+      }
+    };
+
+    const handleEscape = (e) => {
+      if (e.key === "Escape") {
+        setMenuOpen(false);
+        burgerRef.current?.focus();
+      }
+    };
+
+    document.addEventListener("pointerdown", handleClickOutside);
+    document.addEventListener("keydown", handleEscape);
+
+    return () => {
+      document.addEventListener("pointerdown", handleClickOutside);
+      document.addEventListener("keydown", handleEscape);
+    };
+  }, [menuOpen]);
 
   return (
     <div className="navbar-wrapper">
@@ -30,6 +61,7 @@ const Navbar = () => {
 
       <nav
         id="main-navigation"
+        ref={menuRef}
         className={`navbar-menu-wrapper ${menuOpen ? "is-open" : ""}`}
         aria-label="Основная навигация"
       >
@@ -71,6 +103,7 @@ const Navbar = () => {
         </div>
 
         <button
+          ref={burgerRef}
           className={`burger-btn ${menuOpen ? "is-active" : ""}`}
           onClick={handleMenuToggle}
           aria-label={menuOpen ? "Закрыть меню" : "Открыть меню"}
