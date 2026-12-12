@@ -1,7 +1,70 @@
+import { Link } from "react-router-dom";
+import "./main.css";
+
 const Main = () => {
   return (
-    <div>Main</div>
-  )
-}
+    <div className="home-wrapper">
+      <div className="hero-wrapper">
+        <div className="features-wrapper">
+          <div className="feature"> ›_ Frontend • React • Modern Web</div>
+          <div className="feature"> ›_ API & CMS • Wordpress • Forms </div>
+          <div className="feature"> ›_ Pixel-clean • HTML • SCSS • Responsive </div>
+        </div>
 
-export default Main
+        <div className="header-wrapper">
+          <h1>
+            Frontend developer building fast<span>React • Wordpress • Web interfaces</span>
+          </h1>
+
+          <p>
+            <span>Web</span> — Building responsive interfaces on HTML, CSS, and JavaScript, as well as interactive
+            applications in Vue and React with clean, maintainable code.
+          </p>
+          <p>
+            <span>WordPress</span> — Integrating custom themes from scratch using ACF and essential plugins — fast
+            loading, easy content management, and no bloated templates.
+          </p>
+        </div>
+
+        <div className="btns-wrapper">
+          <Link to={"/projects"} className="btn btn-primary">
+            Explore Projects
+          </Link>
+          <Link to={"/contacts"} className="btn btn-secondary">
+            Get in touch
+          </Link>
+        </div>
+
+        <div className="status-wrapper">
+          <div className="status-header">
+            <p>STATUS</p>
+            <span>Open</span>
+          </div>
+          <div className="status-content">
+            <p>Frontend & Web Developer</p>
+            <p>Available for freelance & product roles</p>
+          </div>
+
+          <hr />
+
+          <div className="status-footer">
+            <div className="core-stack">
+              <p>Core Stack</p>
+              <span>React • Js • Css</span>
+            </div>
+            <div className="core-stack">
+              <p>CMS</p>
+              <span>Wordpress</span>
+            </div>
+            <div className="core-stack">
+              <p>Base</p>
+              <span>Tashkent / Remote</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Main;
