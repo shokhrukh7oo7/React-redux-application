@@ -1,31 +1,15 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import useTheme from "../../hooks/useTheme";
 import "./navbar.css";
 
 import logo from "../../images/R.png";
 import sunIcon from "../../images/sun.svg";
 import moonIcon from "../../images/moon.svg";
 
-const toggleMode = () => {
-  return localStorage.getItem("darkMode") || "dark-mode";
-};
-
 const Navbar = () => {
-  const [theme, setTheme] = useState(toggleMode);
+  const { theme, toggleTheme } = useTheme();
   const [menuOpen, setMenuOpen] = useState(false);
-
-  // theme toggle function
-  const handleThemeToggle = () => {
-    const newTheme = theme === "dark-mode" ? "light" : "dark-mode";
-
-    setTheme(newTheme);
-  };
-
-  useEffect(() => {
-    document.body.classList = "";
-    document.body.classList.add(theme);
-    localStorage.setItem("darkMode", theme);
-  }, [theme]);
 
   const handleMenuToggle = () => {
     setMenuOpen((prev) => !prev);
@@ -44,7 +28,11 @@ const Navbar = () => {
         </Link>
       </div>
 
-      <nav id="main-navigation" className={`navbar-menu-wrapper ${menuOpen ? "is-open" : ""}`}>
+      <nav
+        id="main-navigation"
+        className={`navbar-menu-wrapper ${menuOpen ? "is-open" : ""}`}
+        aria-label="Основная навигация"
+      >
         <NavLink to="/" onClick={handleCloseMenu}>
           Home
         </NavLink>
@@ -66,8 +54,14 @@ const Navbar = () => {
         <div className="navbar-dark-mode">
           <div className={`dark-btn ${theme === "dark-mode" ? "is-dark" : "is-light"}`}>
             <img src={sunIcon} alt="sun" className="theme-icon sun-icon" />
-            <label className="switch" onClick={(e) => e.stopPropagation()}>
-              <input type="checkbox" checked={theme === "dark-mode"} onChange={handleThemeToggle} />
+            <label className="switch">
+              <input
+                type="checkbox"
+                role="switch"
+                checked={theme === "dark-mode"}
+                onChange={toggleTheme}
+                aria-label="Переключить темную тему"
+              />
               <span className="switch-track">
                 <span className="switch-thumb"></span>
               </span>
@@ -79,8 +73,9 @@ const Navbar = () => {
         <button
           className={`burger-btn ${menuOpen ? "is-active" : ""}`}
           onClick={handleMenuToggle}
-          aria-label={"Открыть или закрыть меню"}
+          aria-label={menuOpen ? "Закрыть меню" : "Открыть меню"}
           aria-expanded={menuOpen}
+          aria-controls="main-navigation"
           type="button"
         >
           <span></span>
