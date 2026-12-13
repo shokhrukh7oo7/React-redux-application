@@ -1,14 +1,24 @@
 import { Link } from "react-router-dom";
 import "./main.css";
 
+const features = [
+  "Frontend • React • Modern Web",
+  "API & CMS • WordPress • Forms",
+  "Pixel-clean • HTML • SCSS • Responsive",
+];
+
 const Main = () => {
   return (
     <div className="home-wrapper">
       <div className="hero-wrapper">
         <div className="features-wrapper">
-          <div className="feature"> ›_ Frontend • React • Modern Web</div>
-          <div className="feature"> ›_ API & CMS • Wordpress • Forms </div>
-          <div className="feature"> ›_ Pixel-clean • HTML • SCSS • Responsive </div>
+          <ul className="features-wrapper">
+            {features.map((feature) => (
+              <li className="feature" key={feature}>
+                ›_ {feature}
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="header-wrapper">
@@ -30,15 +40,18 @@ const Main = () => {
           <Link to={"/projects"} className="btn btn-primary">
             Explore Projects
           </Link>
-          <Link to={"/contacts"} download={"#"} className="btn btn-secondary">
+          <a href="../docs/cv.pdf" className="btn btn-secondary" download="Frontend-developer-cv.pdf">
             Download CV
-          </Link>
+          </a>
         </div>
 
         <div className="status-wrapper">
           <div className="status-header">
             <p>STATUS</p>
-            <span><div className="circle pulse "></div>Open</span>
+            <span>
+              <span className="circle pulse" />
+              Open
+            </span>
           </div>
           <div className="status-content">
             <p>Frontend & Web Developer</p>
