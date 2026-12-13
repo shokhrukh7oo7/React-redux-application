@@ -27,7 +27,7 @@ const Navbar = () => {
 
     const handleClickOutside = (e) => {
       const clickedOutsideMenu = !menuRef.current?.contains(e.target);
-      const clickedOutsideBurger = !menuRef.current?.contains(e.target);
+      const clickedOutsideBurger = !burgerRef.current?.contains(e.target);
 
       if (clickedOutsideMenu && clickedOutsideBurger) {
         setMenuOpen(false);
