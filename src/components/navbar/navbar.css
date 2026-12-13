@@ -62,13 +62,6 @@
   position: relative;
   font-size: 20px;
   font-weight: 600;
-  background: linear-gradient(90deg, #38f8ff 0%, #67b8ff 48%, #c084fc 100%);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0 10px rgba(56, 248, 255, 0.35)) drop-shadow(0 0 18px rgba(168, 85, 247, 0.35));
-  animation: neonAnim 4s alternate-reverse infinite;
 }
 
 .navbar-menu-wrapper a::after {
@@ -96,6 +89,13 @@
 
 .navbar-menu-wrapper a.active {
   filter: drop-shadow(0 0 14px rgba(56, 248, 255, 0.7)) drop-shadow(0 0 24px rgba(192, 132, 252, 0.8));
+  background: linear-gradient(90deg, #38f8ff 0%, #67b8ff 48%, #c084fc 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(56, 248, 255, 0.35)) drop-shadow(0 0 18px rgba(168, 85, 247, 0.35));
+  animation: neonAnim 4s alternate-reverse infinite;
 }
 
 .navbar-menu-wrapper a.active::after {

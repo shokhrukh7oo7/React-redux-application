@@ -13,7 +13,7 @@ const Main = () => {
 
         <div className="header-wrapper">
           <h1>
-            Frontend developer building fast<span>React • Wordpress • Web interfaces</span>
+            Frontend developer building <br /> fast <span>React • Wordpress • Web interfaces</span>
           </h1>
 
           <p>
@@ -30,15 +30,15 @@ const Main = () => {
           <Link to={"/projects"} className="btn btn-primary">
             Explore Projects
           </Link>
-          <Link to={"/contacts"} className="btn btn-secondary">
-            Get in touch
+          <Link to={"/contacts"} download={"#"} className="btn btn-secondary">
+            Download CV
           </Link>
         </div>
 
         <div className="status-wrapper">
           <div className="status-header">
             <p>STATUS</p>
-            <span>Open</span>
+            <span><div className="circle pulse "></div>Open</span>
           </div>
           <div className="status-content">
             <p>Frontend & Web Developer</p>
