@@ -6,8 +6,8 @@
   gap: 20px;
   padding: 20px;
   margin: 20px 0;
-  background-color: var(--color-second-black);
-  border: 1px solid var(--color-purple-neon-hover);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-accent);
   border-radius: 12px;
 }
 
@@ -22,7 +22,6 @@
   align-items: center;
   font-size: clamp(18px, 2vw, 32px);
   font-weight: 600;
-  font-family: "Courier New", Courier, monospace;
 }
 
 .navbar-wrapper .logo-wrapper img {
@@ -166,7 +165,7 @@
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background-color: var(--color-purple-neon);
+  background-color: var(--accent-primary);
   transition: background-color 0.25s ease;
 }
 
@@ -177,7 +176,7 @@
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background-color: var(--color-white);
+  background-color: var(--text-primary);
   transition: transform 0.25s ease;
 }
 
@@ -186,8 +185,13 @@
 }
 
 .dark-btn .switch input:focus-visible + .switch-track {
-  outline: 2px solid var(--color-purple-neon);
+  outline: 2px solid var(--accent-primary);
   outline-offset: 3px;
+}
+
+.switch:has(input:checked):before {
+  background-color: transparent;
+  inset-inline-start: inherit;
 }
 
 .burger-btn {
@@ -198,7 +202,7 @@
   width: 40px;
   height: 40px;
   padding: 8px;
-  border: 1px solid var(--color-purple-neon-hover);
+  border: 1px solid var(--border-accent);
   border-radius: 8px;
   cursor: pointer;
 }
@@ -207,7 +211,7 @@
   display: block;
   width: 100%;
   height: 2px;
-  background-color: var(--color-purple-neon-hover);
+  background-color: var(--border-accent);
   border-radius: 2px;
   transition:
     transform 0.25s ease,
@@ -241,8 +245,8 @@
     align-items: flex-start;
     gap: 16px;
     padding: 20px;
-    background-color: var(--color-second-black);
-    border: 1px solid var(--color-purple-neon-hover);
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-accent);
     border-radius: 12px;
     z-index: 50;
   }

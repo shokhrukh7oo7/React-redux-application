@@ -1,19 +1,28 @@
 /* root */
 :root {
-  /* main colors */
-  --color-black: #09090b;
-  --color-second-black: #141418;
-  --color-purple-neon: #a855f7;
-  --color-white: #ffffff;
-  --color-gray: #71717a;
-  --color-green: #66ff99;
+  color-scheme: dark;
+  /* background */
+  --bg-primary: #09090b;
+  --bg-secondary: #141418;
+  --bg-card: #121216;
+  --bg-hover: #27272a;
 
-  /* additional shades for interfaces */
-  --color-black-elevated: #121216;
-  --color-purple-neon-hover: #c084fc;
-  --color-purple-neon-glow: rgba(168, 85, 247, 0.35);
-  --color-gray-light: #e4e4e7;
-  --color-gray-dark: #27272a;
+  /* text */
+  --text-primary: #ffffff;
+  --text-secondary: #e4e4e7;
+  --text-muted: #71717a;
+
+  /* borders */
+  --border-color: #27272a;
+  --border-accent: #c084fc;
+
+  /* accent */
+  --accent-primary: #a854f7;
+  --accent-hover: #c084fc;
+  --accent-glow: rgba(168, 85, 247, 0.35);
+
+  /* status */
+  --color-success: #66ff99;
 
   /* container */
   --container-max-width: 1920px;
@@ -35,30 +44,45 @@ html {
 }
 
 body.light {
-  --color-black: #ffffff;
-  --color-second-black: #f6f7f9;
-}
+  color-scheme: light;
+  /* Backgrounds */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f7f9;
+  --bg-card: #ffffff;
+  --bg-hover: #eeeef2;
 
-body.light .navbar-wrapper {
-  border-color: #f6f7f9;
+  /* Text */
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  /* Borders */
+  --border-color: #e4e4e7;
+  --border-accent: #c084fc;
+
+  /* Accent */
+  --accent-primary: #9333ea;
+  --accent-hover: #7e22ce;
+  --accent-glow: rgba(147, 51, 234, 0.15);
+
+  /* Status */
+  --color-success: #16a34a;
 }
 
 body {
-  /* min-height: 100vh; */
-  background-color: var(--color-black);
-  color: var(--color-white);
-  font-family:
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    Roboto,
-    sans-serif;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
 
   font-family: "Courier New", Courier, monospace;
+
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 img,
@@ -92,6 +116,11 @@ a {
 ul,
 ol {
   list-style: none;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-color);
 }
 
 .container {

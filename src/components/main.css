@@ -1,8 +1,8 @@
 .home-wrapper {
   padding: 20px;
   border-radius: 12px;
-  background-color: var(--color-second-black);
-  border: 1px solid var(--color-purple-neon-hover);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-accent);
 }
 
 .hero-wrapper {
@@ -13,14 +13,13 @@
 
 .features-wrapper {
   display: flex;
-  /* justify-content: space-between; */
   gap: clamp(5px, 1.3vw, 20px);
 }
 
 .features-wrapper .feature {
   padding: 0 10px;
   border-radius: 12px;
-  border: 1px solid var(--color-purple-neon-hover);
+  border: 1px solid var(--border-accent);
   font-size: clamp(14px, 1vw, 16px);
 }
 
@@ -32,7 +31,6 @@
 .header-wrapper h1 {
   font-size: clamp(20px, 3vw, 48px);
   font-weight: 600;
-  color: var(--color-white);
 }
 
 .header-wrapper h1 span {
@@ -48,7 +46,6 @@
 .header-wrapper p {
   font-size: clamp(14px, 1.3vw, 20px);
   font-weight: 400;
-  color: var(--color-white);
 }
 
 .btns-wrapper {
@@ -63,22 +60,21 @@
   font-size: clamp(14px, 1.3vw, 20px);
   font-weight: 600;
   background-color: transparent;
-  color: var(--color-white);
-  border-color: var(--color-purple-neon-hover);
+  border-color: var(--border-accent);
   transition: all 0.3s ease;
 }
 
 .btns-wrapper a:hover {
-  background-color: var(--color-black);
-  color: var(--color-white);
+  background-color: var(--bg-primary);
+  color: var(--border-accent);
 }
 
 /* status section start */
 .status-wrapper {
-  background-color: var(--color-black);
+  background-color: var(--bg-primary);
   padding: 20px;
   border-radius: 12px;
-  border: 1px solid var(--color-purple-neon-hover);
+  border: 1px solid var(--border-accent);
 }
 
 .status-header {
@@ -89,7 +85,7 @@
 }
 
 .status-header p {
-  color: var(--color-gray);
+  color: var(--text-secondary);
   font-size: 14px;
 }
 
@@ -97,7 +93,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--color-green);
+  color: var(--color-success);
   font-size: 14px;
 }
 
@@ -106,7 +102,7 @@
   height: 10px;
   border-radius: 50%;
   box-shadow: 0px 0px 1px 1px #0000001a;
-  background-color: var(--color-green);
+  background-color: var(--color-success);
 }
 
 .status-header .pulse {
@@ -130,11 +126,10 @@
 
 .status-content p {
   font-size: clamp(12px, 1vw, 16px);
-  color: var(--color-white);
 }
 
 .status-content p:last-child {
-  color: var(--color-gray);
+  color: var(--text-secondary);
 }
 
 .status-footer {
@@ -152,12 +147,11 @@
 
 .status-footer .core-stack p {
   font-size: clamp(12px, 1vw, 16px);
-  color: var(--color-gray);
+  color: var(--text-secondary);
 }
 
 .status-footer .core-stack span {
   font-size: clamp(12px, 1vw, 16px);
-  color: var(--color-white);
 }
 /* status section end */
 
