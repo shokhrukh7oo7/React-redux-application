@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import "./main.css";
 
+import cvPdf from "../docs/cv.pdf";
+
 const features = [
   "Frontend • React • Modern Web",
   "API & CMS • WordPress • Forms",
@@ -40,7 +42,7 @@ const Main = () => {
           <Link to={"/projects"} className="btn btn-primary">
             Explore Projects
           </Link>
-          <a href="../docs/cv.pdf" className="btn btn-secondary" download="Frontend-developer-cv.pdf">
+          <a href={cvPdf} className="btn btn-secondary" download="cv.pdf">
             Download CV
           </a>
         </div>
