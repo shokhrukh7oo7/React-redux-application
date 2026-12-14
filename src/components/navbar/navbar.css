@@ -251,10 +251,6 @@
     z-index: 50;
   }
 
-  body.light .navbar-menu-wrapper {
-    border-color: #f6f7f9;
-  }
-
   .navbar-menu-wrapper.is-open {
     display: flex;
   }
