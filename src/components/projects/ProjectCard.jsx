@@ -7,12 +7,12 @@ const ProjectCard = ({ project }) => {
         <span className="project-category">{project.category}</span>
 
         <span className="project-meta">
-          {project.featured && "Featured"} • {project.year}
+          {project.featured && "Избранное • "} {project.year}
         </span>
       </div>
 
       <div className="project-preview">
-        <img src={project.img} alt={project.alt} />
+        <img src={project.img} alt={project.alt || project.title} loading="lazy" decoding="async" />
       </div>
 
       <div className="project-content">

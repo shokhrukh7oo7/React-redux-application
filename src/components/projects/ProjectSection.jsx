@@ -8,14 +8,14 @@ const ProjectSection = () => {
 
   return (
     <section className="projects-section">
-      <div className="projetcs-container">
+      <div className="projects-container">
         <div className="projects-header">
           <div>
             <span className="section-label">Selected Work</span>
             <h2>Featured Projects</h2>
           </div>
 
-          <Link to={"/projects"} className="all-projects">
+          <Link to="/projects" className="all-projects">
             All {projects.length} projects ↗
           </Link>
         </div>
