@@ -1,49 +1,48 @@
-import pulseImg from "../../images/R.png";
+import foodLoverImg from "../../images/foodlover.jpg";
+import starexImg from "../../images/starex.jpg";
+import spetsialistImg from "../../images/spetsialist.jpg";
 
 const projects = [
   {
     id: 1,
-    title: "Pulse Workspace UI",
-    category: "React / JS",
+    title: "Food Lover Restaurant",
+    category: "UI / Web Apps",
     year: "2026",
     featured: true,
-    slug: "pulse-ui",
-    img: pulseImg,
+    img: foodLoverImg,
     description:
-      "Modular task & sprint board with keyboard shortcuts, real-time filtering, and adaptive dark/light tokens.",
-    technologies: ["React", "JavaScript", "CSS", "Vite"],
-    github: "https://github.com",
-    demo: "https://rendora-react-ap.netlift.app",
+      "Интерактивный сайт ресторана с фильтрацией меню, отправкой заявок в Telegram и кастомной сборкой на Webpack.",
+    technologies: ["HTML", "JavaScript", "CSS", "Webpack"],
+    github: "https://github.com/shokhrukh7oo7/Food-Lover",
+    demo: "https://foodloveer.netlify.app/",
     caseUrl: "/projects/pulse-ui",
   },
   {
     id: 2,
-    title: "Kinetix Custom WP Theme",
-    category: "WordPress",
+    title: "Starex",
+    category: "UI / Web Apps",
     year: "2025",
     featured: true,
-    slug: "wp-atelier",
-    img: pulseImg,
+    img: starexImg,
     description:
-      "Modular task & sprint board with keyboard shortcuts, real-time filtering, and adaptive dark/light tokens.",
-    technologies: ["WordPress", "PHP", "SCSS", "JavaScript"],
-    github: "https://github.com",
-    demo: "https://rendora-react-ap.netlift.app",
+      "Сервис доставки и логистики с отслеживанием посылок, калькулятором, вызовом курьера и личным кабинетом.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/shokhrukh7oo7/starex",
+    demo: "https://starex-uz.netlify.app/",
     caseUrl: "/projects/wp-atelier",
   },
   {
     id: 3,
-    title: "Telemetry Overview App",
-    category: "UI / Web Apps",
+    title: "Spetsialist",
+    category: "WordPress",
     year: "2026",
     featured: true,
-    slug: "metric-board",
-    img: pulseImg,
+    img: spetsialistImg,
     description:
-      "Modular task & sprint board with keyboard shortcuts, real-time filtering, and adaptive dark/light tokens.",
-    technologies: ["React", "REST API", "Modern CSS"],
-    github: "https://github.com",
-    demo: "https://rendora-react-ap.netlift.app",
+      "Корпоративный сайт учебного центра с интеграцией онлайн-оплаты, отправкой заявок, мультиязычностью и адаптивной версткой.",
+    technologies: ["WordPress", "HTML", "JavaScript", "PHP", "Modern CSS"],
+    github: "https://github.com/shokhrukh7oo7/Spetsialist_WordPress",
+    demo: "https://spetsialist.netlify.app/",
     caseUrl: "/projects/metric-board",
   },
 ];

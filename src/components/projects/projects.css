@@ -88,14 +88,16 @@
 }
 
 .project-preview {
+  width: 100%;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
-  border-radius: 8px;
 }
 
 .project-preview img {
-  aspect-ratio: 2/1;
-  object-fit: contain;
-  height: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
   border-radius: 8px;
   border: 1px solid var(--border-accent);
 }
@@ -104,6 +106,7 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
+  min-height: 106px;
 }
 
 .project-content h3 {
