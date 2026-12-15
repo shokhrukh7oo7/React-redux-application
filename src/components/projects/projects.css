@@ -179,6 +179,29 @@
   height: 22px;
 }
 
+/* modal */
+.project-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  backdrop-filter: blur(20px);
+  z-index: 4;
+}
+.project-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 700px;
+  background-color: var(--text-color-white);
+  padding: clamp(16px, 1.5vw, 24px);
+  z-index: 10;
+  border-radius: 8px;
+}
+
 @media (max-width: 992px) {
   .projects-grid {
     grid-template-columns: repeat(2, 1fr);

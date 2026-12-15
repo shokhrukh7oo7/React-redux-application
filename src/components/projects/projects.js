@@ -12,10 +12,12 @@ const projects = [
     img: foodLoverImg,
     description:
       "Интерактивный сайт ресторана с фильтрацией меню, отправкой заявок в Telegram и кастомной сборкой на Webpack.",
+    fullDescription:
+      "Food Lover - современный сайт ресторана с интерактивным меню, адаптивным дизайном и интеграцией Telegram для обработки заявок.",
+    features: ["Адаптивная вёрстка", "Фильтрация меню", "Интеграция Telegram", "Интерактивные элементы", "Webpack"],
     technologies: ["HTML", "JavaScript", "CSS", "Webpack"],
     github: "https://github.com/shokhrukh7oo7/Food-Lover",
     demo: "https://foodloveer.netlify.app/",
-    caseUrl: "/projects/pulse-ui",
   },
   {
     id: 2,
@@ -26,10 +28,19 @@ const projects = [
     img: starexImg,
     description:
       "Сервис доставки и логистики с отслеживанием посылок, калькулятором, вызовом курьера и личным кабинетом.",
+    fullDescription:
+      "Starex — веб-платформа логистической компании, предназначенная для удобного управления доставкой и отслеживания посылок.",
+
+    features: [
+      "Отслеживание посылок",
+      "Калькулятор доставки",
+      "Вызов курьера",
+      "Личный кабинет",
+      "Адаптивный интерфейс",
+    ],
     technologies: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/shokhrukh7oo7/starex",
     demo: "https://starex-uz.netlify.app/",
-    caseUrl: "/projects/wp-atelier",
   },
   {
     id: 3,
@@ -40,10 +51,13 @@ const projects = [
     img: spetsialistImg,
     description:
       "Корпоративный сайт учебного центра с интеграцией онлайн-оплаты, отправкой заявок, мультиязычностью и адаптивной версткой.",
+    fullDescription:
+      "Spetsialist — корпоративный сайт учебного центра на WordPress с мультиязычностью и функционалом обработки заявок.",
+
+    features: ["WordPress CMS", "Мультиязычность", "Онлайн-оплата", "Формы обратной связи", "Адаптивная вёрстка"],
     technologies: ["WordPress", "HTML", "JavaScript", "PHP", "Modern CSS"],
     github: "https://github.com/shokhrukh7oo7/Spetsialist_WordPress",
     demo: "https://spetsialist.netlify.app/",
-    caseUrl: "/projects/metric-board",
   },
 ];
 

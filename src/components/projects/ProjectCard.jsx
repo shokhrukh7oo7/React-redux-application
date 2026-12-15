@@ -1,6 +1,4 @@
-import { Link } from "react-router-dom";
-
-const ProjectCard = ({ project }) => {
+const ProjectCard = ({ project, onOpen }) => {
   return (
     <div className="project-card">
       <div className="project-card-header">
@@ -27,9 +25,13 @@ const ProjectCard = ({ project }) => {
       </div>
 
       <div className="project-card-footer">
-        <Link to={project.caseUrl} className="projects-details">
+        {/* <Link to={project.caseUrl} className="projects-details">
           Case Details ↗
-        </Link>
+        </Link> */}
+
+        <button type="button" className="projects-details" onClick={() => onOpen(project.id)}>
+          Case Details ↗
+        </button>
 
         <div className="project-links">
           {project.github && (
