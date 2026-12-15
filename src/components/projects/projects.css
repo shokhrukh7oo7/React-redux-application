@@ -132,6 +132,7 @@
 }
 
 .project-technologies span {
+  font-size: 15px;
   padding: 0 10px;
   border-radius: 4px;
   border: 1px solid var(--text-muted);
@@ -196,10 +197,78 @@
   transform: translate(-50%, -50%);
   width: 100%;
   max-width: 700px;
-  background-color: var(--text-color-white);
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-accent);
   padding: clamp(16px, 1.5vw, 24px);
   z-index: 10;
-  border-radius: 8px;
+  border-radius: 12px;
+}
+.project-modal .project-modal-close {
+  padding: 0 10px;
+  font-size: 32px;
+  position: absolute;
+  right: 5px;
+  top: 5px;
+}
+.project-modal .project-modal-image {
+  margin: 30px 0;
+}
+.project-modal .project-modal-image img {
+  border-radius: 10px;
+}
+
+.project-modal .project-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.project-modal .project-modal-content span {
+  font-size: 14px;
+}
+.project-modal .project-modal-content h2 {
+  font-size: clamp(18px, 2vw, 32px);
+  font-weight: 600;
+}
+
+.project-modal .project-modal-content p {
+  font-size: clamp(14px, 1.3vw, 20px);
+  font-weight: 400;
+  line-height: 100%;
+}
+
+.project-modal .project-modal-content .project-modal-features {
+  margin: 10px 0;
+}
+.project-modal .project-modal-content .project-modal-features h3 {
+  font-size: clamp(18px, 2vw, 32px);
+  font-weight: 600;
+}
+.project-modal .project-modal-content .project-modal-features ul {
+  display: flex;
+  flex-direction: column;
+  padding-left: 20px;
+}
+.project-modal .project-modal-content .project-modal-features ul li {
+  font-size: clamp(14px, 1.3vw, 20px);
+  font-weight: 400;
+  line-height: 120%;
+  list-style-type: disc;
+}
+
+.project-modal .project-modal-content .project-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+.project-modal .project-modal-content .project-modal-actions a {
+  border: 1px solid var(--text-muted);
+  border-radius: 4px;
+  padding: 0 10px;
+  font-size: clamp(14px, 1.3vw, 20px);
+  font-weight: 400;
+  background-color: var(--border-accent);
 }
 
 @media (max-width: 992px) {

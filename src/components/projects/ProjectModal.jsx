@@ -8,41 +8,30 @@ import { closeModal } from "../../redux/projectsSlice";
 const ProjectModal = () => {
   const dispatch = useDispatch();
 
-  // Получаем данные из Redux
   const { selectedProjectId, isModalOpen } = useSelector((state) => state.projects);
 
-  // Находим проект по ID
   const selectedProject = projects.find((project) => project.id === selectedProjectId);
 
-  // Закрываем модальное окно
   const handleClose = () => {
     dispatch(closeModal());
   };
 
-  // Escape + блокировка прокрутки
   useEffect(() => {
     if (!isModalOpen) return;
-
     const previousOverflow = document.body.style.overflow;
-
     const handleKeyDown = (event) => {
       if (event.key === "Escape") {
         handleClose();
       }
     };
-
     document.body.style.overflow = "hidden";
-
     window.addEventListener("keydown", handleKeyDown);
-
     return () => {
       document.body.style.overflow = previousOverflow;
-
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [isModalOpen]);
 
-  // Если окно закрыто, ничего не показываем
   if (!isModalOpen || !selectedProject) {
     return null;
   }
@@ -74,7 +63,7 @@ const ProjectModal = () => {
           <p>{selectedProject.fullDescription}</p>
 
           <div className="project-modal-features">
-            <h3>Key Features</h3>
+            <h3>Ключевые функции</h3>
 
             <ul>
               {selectedProject.features.map((feature) => (
