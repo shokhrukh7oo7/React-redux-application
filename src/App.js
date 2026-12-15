@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
-import { Main, Login, Register } from "./components";
+import { Main } from "./components";
+import ProjectPage from "./pages/projects/ProjectPage";
 import Navbar from "./components/navbar/navbar";
 import ProjectModal from "./components/projects/ProjectModal";
 
@@ -10,8 +11,7 @@ const App = () => {
 
       <Routes>
         <Route path="/" element={<Main />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/register" element={<Register />} />
+        <Route path="/projects" element={<ProjectPage />} />
       </Routes>
       <ProjectModal />
       <div className="overlay"></div>

@@ -1,12 +1,16 @@
 import foodLoverImg from "../../images/foodlover.jpg";
 import starexImg from "../../images/starex.jpg";
 import spetsialistImg from "../../images/spetsialist.jpg";
+import cinelogImg from "../../images/cinelog.jpg";
+import paintImg from "../../images/paint.jpg";
+import eatTurkishImg from "../../images/eatTurkish.jpg"
 
 const projects = [
   {
     id: 1,
     title: "Food Lover Restaurant",
     category: "UI / Web Apps",
+    categories: ["UI / Web Apps"],
     year: "2026",
     featured: true,
     img: foodLoverImg,
@@ -23,6 +27,7 @@ const projects = [
     id: 2,
     title: "Starex",
     category: "UI / Web Apps",
+    categories: ["UI / Web Apps", "WordPress"],
     year: "2025",
     featured: true,
     img: starexImg,
@@ -46,6 +51,7 @@ const projects = [
     id: 3,
     title: "Spetsialist",
     category: "WordPress",
+    categories: ["UI / Web Apps", "WordPress"],
     year: "2026",
     featured: true,
     img: spetsialistImg,
@@ -58,6 +64,71 @@ const projects = [
     technologies: ["WordPress", "HTML", "JavaScript", "PHP", "Modern CSS"],
     github: "https://github.com/shokhrukh7oo7/Spetsialist_WordPress",
     demo: "https://spetsialist.netlify.app/",
+  },
+  {
+    id: 5,
+    title: "EatTurkish",
+    category: "UI / Web Apps",
+    categories: ["UI / Web Apps"],
+    year: "2022",
+    featured: false,
+    img: eatTurkishImg,
+    description:
+      "Адаптивный веб-сайт турецкого ресторана с интерактивным меню, фильтрацией блюд по категориям и быстрым оформлением заказа.",
+    fullDescription:
+      "Многофункциональный сайт турецкого ресторана, созданный для удобного знакомства с кухней заведения и быстрого онлайн-заказа. Пользователи могут просматривать меню с фильтрацией по категориям блюд, изучать состав и цены, формировать заказ и отправлять заявку прямо с сайта, а вся сборка проекта оптимизирована под быструю загрузку на мобильных и десктопных устройствах.",
+    features: [
+      "Интерактивное меню с фильтрацией блюд по категориям",
+      "Адаптивная вёрстка под мобильные устройства и десктоп",
+      "Форма заказа / обратная связь с отправкой уведомлений (например, в Telegram)",
+    ],
+    technologies: ["React", "JavaScript", "CSS"],
+    github: "https://github.com/shokhrukh7oo7/exam-period",
+    demo: "https://eat-turkish-food.netlify.app/",
+  },
+  {
+    id: 5,
+    title: "Cinelog",
+    category: "React JS",
+    categories: ["React / JS"],
+    year: "2025",
+    featured: false,
+    img: cinelogImg,
+    description:
+      "Веб-приложение на React для учёта фильмов и сериалов с поиском, фильтрацией, счётчиком просмотров и добавлением новых позиций.",
+    fullDescription:
+      "Интерактивный трекер фильмов на React, позволяющий вести личный список картин, отслеживать количество просмотров, отмечать избранное и быстро находить нужные тайтлы через строку поиска и вкладки фильтрации (All movies, Famous movies, Most watched movies). Пользователь может добавлять новые фильмы с указанием числа просмотров и удалять лишние записи в реальном времени.",
+    features: [
+      "Добавление новых фильмов и счётчика просмотров",
+      "Поиск по названию и фильтрация по категориям",
+      "Сводная статистика по общему числу фильмов и избранному",
+      "Удаление записей из списка",
+    ],
+    technologies: ["React", "JavaScript", "CSS"],
+    github: "https://github.com/shokhrukh7oo7/CineLog-in-React-js",
+    demo: "https://cinelooog.netlify.app/",
+  },
+  {
+    id: 6,
+    title: "Paint",
+    category: "UI / Web Apps",
+    categories: ["UI / Web Apps", "WordPress"],
+    year: "2025",
+    featured: false,
+    img: paintImg,
+    description:
+      "Веб-приложение для рисования на HTML5 Canvas с выбором цвета, толщины линии, инструментов и очисткой холста.",
+    fullDescription:
+      "Интерактивный графический редактор в браузере на базе HTML5 Canvas, позволяющий рисовать от руки, менять цвет и размер кисти, стирать элементы, очищать холст и сохранять готовый рисунок. Проект сфокусирован на плавной работе с координатами указателя, событиями мыши/касаний и отрисовкой графики на холсте.",
+    features: [
+      "Рисование на HTML5 Canvas с отслеживанием координат курсора",
+      "Настройка цвета и толщины кисти / ластика",
+      "Очистка холста и экспорт изображения",
+      "Адаптация под управление мышью и сенсорным экраном",
+    ],
+    technologies: ["HTML", "JavaScript", "CSS"],
+    github: "https://github.com/shokhrukh7oo7/Paint",
+    demo: "https://painter-canvas.netlify.app/",
   },
 ];
 

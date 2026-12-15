@@ -62,7 +62,7 @@
     transform 0.25s ease,
     border-color 0.25s ease,
     box-shadow 0.25s ease;
-    background-color: var(--bg-secondary); 
+  background-color: var(--bg-secondary);
 }
 
 .project-card:hover {
@@ -184,12 +184,14 @@
 /* modal */
 .project-modal-overlay {
   position: fixed;
-  top: 0;
-  left: 0;
-  bottom: 0;
-  width: 100%;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* важно: не center по вертикали, иначе верх обрезается при скролле */
+  overflow-y: auto;
+  padding: 24px 16px;
   backdrop-filter: blur(20px);
-  z-index: 4;
 }
 .project-modal {
   position: fixed;
@@ -198,6 +200,9 @@
   transform: translate(-50%, -50%);
   width: 100%;
   max-width: 700px;
+  max-height: calc(100svh - 48px);
+  overflow-y: auto;
+  margin: auto;
   background-color: var(--bg-primary);
   border: 1px solid var(--border-accent);
   padding: clamp(16px, 1.5vw, 24px);
