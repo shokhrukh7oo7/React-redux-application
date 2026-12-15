@@ -21,7 +21,7 @@ const ProjectModal = () => {
     const previousOverflow = document.body.style.overflow;
     const handleKeyDown = (event) => {
       if (event.key === "Escape") {
-        handleClose();
+        dispatch(closeModal());
       }
     };
     document.body.style.overflow = "hidden";
@@ -30,7 +30,7 @@ const ProjectModal = () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [isModalOpen]);
+  }, [isModalOpen, dispatch]);
 
   if (!isModalOpen || !selectedProject) {
     return null;
