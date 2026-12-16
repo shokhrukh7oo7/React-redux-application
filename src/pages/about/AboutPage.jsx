@@ -35,7 +35,7 @@ const AboutPage = () => {
 
         <div className="process-grid">
           {processSteps.map((step) => (
-            <div className="proecss-card" key={step.number}>
+            <div className="process-card" key={step.number}>
               <span className="process-number">{step.number}</span>
               <h4>{step.title}</h4>
               <p>{step.description}</p>
