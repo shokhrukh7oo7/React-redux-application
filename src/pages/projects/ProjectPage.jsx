@@ -12,7 +12,7 @@ const categories = ["Все", "React / JS", "WordPress", "UI / Web Apps", "Vue J
 
 const ProjectPage = () => {
   const [activeCategory, setActiveCategory] = useState("Все");
-  const [visibleCount, setVisibleCount] = useState(3);
+  const [visibleCount, setVisibleCount] = useState(6);
 
   const dispatch = useDispatch();
 

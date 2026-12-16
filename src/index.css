@@ -70,7 +70,7 @@ body.light {
 }
 
 body {
-  min-height: 100vh;
+  /* min-height: 100vh; */
   background-color: var(--bg-primary);
   color: var(--text-primary);
   font-family: Georgia, 'Times New Roman', Times, serif;
