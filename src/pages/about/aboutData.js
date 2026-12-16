@@ -1,3 +1,4 @@
+// about card
 export const aboutData = [
   {
     id: "frontend",
@@ -34,5 +35,29 @@ export const aboutData = [
       "Git / GitHub Version Control & Clean PRs",
       "Thoughtful Empty, Loading & Error States",
     ],
+  },
+];
+
+// processSteps
+export const processSteps = [
+  {
+    number: "01",
+    title: "Discovery & Scope",
+    description: "Reviewing project goals, Figma layouts, content structure, and technical requirements.",
+  },
+  {
+    number: "02",
+    title: "Architecture & Setup",
+    description: "Choosing the right stack—React SPA or custom WordPress theme—and structuring clean components.",
+  },
+  {
+    number: "03",
+    title: "Build & Integration",
+    description: "Writing responsive, accessible UI and connecting REST APIs or custom ACF content blocks.",
+  },
+  {
+    number: "04",
+    title: "QA, Speed & Launch",
+    description: "Testing across devices and browsers, optimizing assets, and deploying a production-ready build.",
   },
 ];

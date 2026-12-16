@@ -1,6 +1,6 @@
-import { aboutData } from "./aboutData";
-import AboutCart from "./AboutCart";
-import "./AbputPage.css";
+import { aboutData, processSteps } from "./aboutData";
+import AboutCart from "./AboutCard";
+import "./AboutPage.css";
 
 const AboutPage = () => {
   return (
@@ -30,7 +30,19 @@ const AboutPage = () => {
         </div>
       </div>
 
-      
+      <div className="about-process">
+        <span className="about-process-header">How I work</span>
+
+        <div className="process-grid">
+          {processSteps.map((step) => (
+            <div className="proecss-card" key={step.number}>
+              <span className="process-number">{step.number}</span>
+              <h4>{step.title}</h4>
+              <p>{step.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </div>
   );
 };
