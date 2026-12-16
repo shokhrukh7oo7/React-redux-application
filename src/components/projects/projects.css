@@ -134,8 +134,8 @@
 
 .project-technologies span {
   font-size: 15px;
-  padding: 0 10px;
-  border-radius: 4px;
+  padding: 5px 10px;
+  border-radius: 6px;
   border: 1px solid var(--text-muted);
 }
 

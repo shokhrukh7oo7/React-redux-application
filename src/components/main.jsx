@@ -10,6 +10,8 @@ const features = [
   "Pixel-clean • HTML • SCSS • Responsive",
 ];
 
+const aboutSkills = ["React", "JavaScript (ES6+)", "HTML4 & Modern CSS", "Responsive UI", "WordPress", "Git & GitHub"];
+
 const Main = () => {
   return (
     <main>
@@ -85,6 +87,25 @@ const Main = () => {
       </section>
 
       <ProjectSection />
+
+      <section>
+        <div className="home-about-wrapper">
+          <span>О нас и мой подход</span>
+          <h3>Чистая разметка, продуманные отступы, надёжная реализация.</h3>
+          <p>
+            Я связываю детали пользовательского интерфейса с практической разработкой: превращаю макеты в адаптивные
+            React-интерфейсы и кастомные сайты на WordPress, которые легко масштабировать и поддерживать.
+          </p>
+          <Link to={"/about"} className="btn btn-primary">
+            Подробнее о навыках и рабочем процессе ↗
+          </Link>
+          <ul className="skills-wrapper">
+            {aboutSkills.map((aboutSkil) => (
+              <li key={aboutSkil}>{aboutSkil}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
     </main>
   );
 };

@@ -154,6 +154,78 @@
 }
 /* status section end */
 
+/* ABOUT SECTION */
+.home-about-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-accent);
+}
+
+.home-about-wrapper span {
+  font-size: clamp(12px, 1vw, 16px);
+  font-weight: 600;
+  background: linear-gradient(90deg, #38f8ff 0%, #67b8ff 48%, #c084fc 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(56, 248, 255, 0.35)) drop-shadow(0 0 18px rgba(168, 85, 247, 0.35));
+  animation: neonAnim 4s alternate-reverse infinite;
+}
+
+.home-about-wrapper h3 {
+  font-size: clamp(18px, 2vw, 32px);
+  font-weight: 600;
+}
+
+.home-about-wrapper p {
+  font-size: clamp(14px, 1.3vw, 20px);
+  font-weight: 400;
+}
+
+.home-about-wrapper a {
+  font-size: clamp(14px, 1.3vw, 20px);
+  font-weight: 600;
+  background: linear-gradient(90deg, #38f8ff 0%, #67b8ff 48%, #c084fc 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(56, 248, 255, 0.35)) drop-shadow(0 0 18px rgba(168, 85, 247, 0.35));
+  animation: neonAnim 4s alternate-reverse infinite;
+  text-decoration: underline;
+  transition: all 0.3s ease;
+}
+
+.home-about-wrapper a:hover {
+  background: linear-gradient(90deg, #229ea3 0%, #49a6f8 48%, #c996fd 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(56, 248, 255, 0.35)) drop-shadow(0 0 18px rgba(168, 85, 247, 0.35));
+  animation: neonAnim 4s alternate-reverse infinite;
+}
+.home-about-wrapper .skills-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.home-about-wrapper .skills-wrapper li {
+  font-size: 15px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--text-muted);
+}
+
 /* responsive */
 @media (max-width: 1200px) {
   .features-wrapper {

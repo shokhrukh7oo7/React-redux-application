@@ -16,13 +16,11 @@ const ProjectPage = () => {
 
   const dispatch = useDispatch();
 
-  // Фильтруем проекты по выбранной категории
   const filteredProjects =
     activeCategory === "Все" ? projects : projects.filter((project) => project.categories?.includes(activeCategory));
 
   const displayedProjects = filteredProjects.slice(0, visibleCount);
 
-  // Открываем модальное окно
   const handleOpenProject = (id) => {
     dispatch(openModal(id));
   };
@@ -34,7 +32,6 @@ const ProjectPage = () => {
   return (
     <main className="project-page">
       <div className="projects-container">
-        {/* Page Header */}
         <div className="project-page-header">
           <span className="section-label">Мои проекты</span>
 
@@ -43,7 +40,6 @@ const ProjectPage = () => {
           <p>Подборка проектов, экспериментов и цифровых продуктов, которые я создал.</p>
         </div>
 
-        {/* Category Tabs */}
         <div className="project-tabs">
           {categories.map((category) => {
             const count =
@@ -69,7 +65,6 @@ const ProjectPage = () => {
           })}
         </div>
 
-        {/* Projects Grid */}
         <div className="projects-grid">
           {displayedProjects.length > 0 ? (
             displayedProjects.map((project) => (
@@ -93,7 +88,6 @@ const ProjectPage = () => {
           </div>
         )}
 
-        {/* Results Counter */}
         <div className="projects-results">
           Showing {displayedProjects.length} of {projects.length} projects
         </div>
