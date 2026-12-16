@@ -188,7 +188,7 @@
   z-index: 1000;
   display: flex;
   justify-content: center;
-  align-items: flex-start; /* важно: не center по вертикали, иначе верх обрезается при скролле */
+  align-items: flex-start;
   overflow-y: auto;
   padding: 24px 16px;
   backdrop-filter: blur(20px);
