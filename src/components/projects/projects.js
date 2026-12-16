@@ -66,7 +66,7 @@ const projects = [
     demo: "https://spetsialist.netlify.app/",
   },
   {
-    id: 5,
+    id: 4,
     title: "EatTurkish",
     category: "UI / Web Apps",
     categories: ["UI / Web Apps"],

@@ -6,22 +6,29 @@ import ProjectCard from "../../components/projects/ProjectCard";
 
 import { openModal } from "../../redux/projectsSlice";
 
-import "../../components/projects/projects.css";
+import "./ProjectPage.css";
 
-const categories = ["All", "React / JS", "WordPress", "UI / Web Apps", "Vue JS"];
+const categories = ["Все", "React / JS", "WordPress", "UI / Web Apps", "Vue JS"];
 
 const ProjectPage = () => {
-  const [activeCategory, setActiveCategory] = useState("All");
+  const [activeCategory, setActiveCategory] = useState("Все");
+  const [visibleCount, setVisibleCount] = useState(3);
 
   const dispatch = useDispatch();
 
   // Фильтруем проекты по выбранной категории
   const filteredProjects =
-    activeCategory === "All" ? projects : projects.filter((project) => project.categories?.includes(activeCategory));
+    activeCategory === "Все" ? projects : projects.filter((project) => project.categories?.includes(activeCategory));
+
+  const displayedProjects = filteredProjects.slice(0, visibleCount);
 
   // Открываем модальное окно
   const handleOpenProject = (id) => {
     dispatch(openModal(id));
+  };
+
+  const handleLoadMore = () => {
+    setVisibleCount((prevCount) => prevCount + 3);
   };
 
   return (
@@ -29,20 +36,18 @@ const ProjectPage = () => {
       <div className="projects-container">
         {/* Page Header */}
         <div className="project-page-header">
-          <span className="section-label">MY WORK</span>
+          <span className="section-label">Мои проекты</span>
 
-          <h1>
-            All Projects<span>.</span>
-          </h1>
+          <h1>Избранные проекты: React Js, Vue Js, WordPress, UI, Flutter.</h1>
 
-          <p>A collection of projects, experiments and digital experiences I've built.</p>
+          <p>Подборка проектов, экспериментов и цифровых продуктов, которые я создал.</p>
         </div>
 
         {/* Category Tabs */}
         <div className="project-tabs">
           {categories.map((category) => {
             const count =
-              category === "All"
+              category === "Все"
                 ? projects.length
                 : projects.filter((project) => project.categories?.includes(category)).length;
 
@@ -51,7 +56,10 @@ const ProjectPage = () => {
                 key={category}
                 type="button"
                 className={`project-tab ${activeCategory === category ? "active" : ""}`}
-                onClick={() => setActiveCategory(category)}
+                onClick={() => {
+                  setActiveCategory(category);
+                  setVisibleCount(6);
+                }}
               >
                 {category}
 
@@ -63,22 +71,31 @@ const ProjectPage = () => {
 
         {/* Projects Grid */}
         <div className="projects-grid">
-          {filteredProjects.length > 0 ? (
-            filteredProjects.map((project) => (
+          {displayedProjects.length > 0 ? (
+            displayedProjects.map((project) => (
               <ProjectCard key={project.id} project={project} onOpen={handleOpenProject} />
             ))
           ) : (
             <div className="projects-empty">
-              <h3>No projects found</h3>
+              <h3>Проекты не найдены</h3>
 
-              <p>There are no projects in this category yet.</p>
+              <p>В этой категории пока нет проектов.</p>
             </div>
           )}
         </div>
 
+        {visibleCount < filteredProjects.length && (
+          <div className="projects-load-more">
+            <button type="button" onClick={handleLoadMore} className="load-more-btn">
+              Загрузить еще
+              <span>↓</span>
+            </button>
+          </div>
+        )}
+
         {/* Results Counter */}
         <div className="projects-results">
-          Showing {filteredProjects.length} of {projects.length} projects
+          Showing {displayedProjects.length} of {projects.length} projects
         </div>
       </div>
     </main>

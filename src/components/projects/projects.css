@@ -48,7 +48,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
-  margin: clamp(10px, 1.5vw, 20px) 0;
+  /* margin: clamp(10px, 1.5vw, 20px) 0; */
 }
 
 .project-card {
@@ -107,7 +107,7 @@
   display: flex;
   flex-direction: column;
   gap: 5px;
-  min-height: 106px;
+  min-height: 92px;
 }
 
 .project-content h3 {
@@ -281,6 +281,12 @@
 @media (max-width: 992px) {
   .projects-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .project-content {
+    min-height: auto;
   }
 }
 
