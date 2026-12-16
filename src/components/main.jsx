@@ -90,20 +90,31 @@ const Main = () => {
 
       <section>
         <div className="home-about-wrapper">
-          <span>О нас и мой подход</span>
-          <h3>Чистая разметка, продуманные отступы, надёжная реализация.</h3>
+          <span>About & Approach</span>
+          <h3>Clean markup, thoughtful spacing, reliable delivery.</h3>
           <p>
-            Я связываю детали пользовательского интерфейса с практической разработкой: превращаю макеты в адаптивные
-            React-интерфейсы и кастомные сайты на WordPress, которые легко масштабировать и поддерживать.
+            I bridge UI detail and practical engineering—turning layouts into responsive React interfaces and custom
+            WordPress sites that stay easy to scale and maintain.
           </p>
           <Link to={"/about"} className="btn btn-primary">
-            Подробнее о навыках и рабочем процессе ↗
+            More about skills & workflow ↗
           </Link>
           <ul className="skills-wrapper">
             {aboutSkills.map((aboutSkil) => (
               <li key={aboutSkil}>{aboutSkil}</li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="footer-section-container">
+        <div className="footer-section">
+          <div className="content-wrapper">
+            <h3>Have a project or frontend role in mind?</h3>
+            <p>Share a brief, timeline, or idea—let's see how we can build it cleanly.</p>
+          </div>
+
+          <Link to={"/contact"}>Начать разговор</Link>
         </div>
       </section>
     </main>

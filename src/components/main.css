@@ -226,6 +226,51 @@
   border: 1px solid var(--text-muted);
 }
 
+/* FOOTER SECTION */
+.footer-section-container {
+  margin: clamp(20px, 3vw, 46px) 0;
+}
+
+.footer-section-container .footer-section {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-accent);
+}
+
+.footer-section-container .footer-section .content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.footer-section-container .footer-section .content-wrapper h3 {
+  font-size: clamp(16px, 1.5vw, 24px);
+  font-weight: 600;
+}
+.footer-section-container .footer-section .content-wrapper p {
+  font-size: clamp(14px, 1.2vw, 18px);
+  font-weight: 400;
+}
+
+.footer-section-container .footer-section a {
+  padding: 15px 15px;
+  font-size: clamp(12px, 1vw, 16px);
+  font-weight: 600;
+  border-radius: 12px;
+  background-color: transparent;
+  border: 1px solid var(--border-accent);
+  transition: all 0.3s ease;
+  text-wrap: nowrap;
+}
+
+.footer-section-container .footer-section a:hover {
+  border-color: var(--text-muted);
+  color: var(--border-accent);
+}
 /* responsive */
 @media (max-width: 1200px) {
   .features-wrapper {
@@ -245,5 +290,17 @@
   }
   .btns-wrapper {
     justify-content: center;
+  }
+  .home-about-wrapper {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .home-about-wrapper .skills-wrapper {
+    justify-content: center;
+  }
+  .footer-section-container .footer-section {
+    flex-direction: column;
+    text-align: center;
   }
 }

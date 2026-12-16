@@ -5,7 +5,7 @@ const ProjectCard = ({ project, onOpen }) => {
         <span className="project-category">{project.category}</span>
 
         <span className="project-meta">
-          {project.featured && "Избранное • "} {project.year}
+          {project.featured && "Featured • "} {project.year}
         </span>
       </div>
 
@@ -25,10 +25,6 @@ const ProjectCard = ({ project, onOpen }) => {
       </div>
 
       <div className="project-card-footer">
-        {/* <Link to={project.caseUrl} className="projects-details">
-          Case Details ↗
-        </Link> */}
-
         <button type="button" className="projects-details" onClick={() => onOpen(project.id)}>
           Case Details ↗
         </button>
