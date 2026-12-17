@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import { Main } from "./components";
 import ProjectPage from "./pages/projects/ProjectPage";
 import Navbar from "./components/navbar/navbar";
+import Footer from "./components/footer/footer";
 import ProjectModal from "./components/projects/ProjectModal";
 import AboutPage from "./pages/about/AboutPage";
 import ExperiencePage from "./pages/experience/ExpereincePage";
@@ -9,16 +10,22 @@ import ExperiencePage from "./pages/experience/ExpereincePage";
 const App = () => {
   return (
     <div className="container">
-      <Navbar />
+      <div className="page-wrapper">
+        <Navbar />
 
-      <Routes>
-        <Route path="/" element={<Main />} />
-        <Route path="/about" element={<AboutPage />} />
-        <Route path="/experience" element={<ExperiencePage />} />
-        <Route path="/projects" element={<ProjectPage />} />
-      </Routes>
-      <ProjectModal />
-      <div className="overlay"></div>
+        <div className="page-main">
+          <Routes>
+            <Route path="/" element={<Main />} />
+            <Route path="/about" element={<AboutPage />} />
+            <Route path="/experience" element={<ExperiencePage />} />
+            <Route path="/projects" element={<ProjectPage />} />
+          </Routes>
+        </div>
+        <ProjectModal />
+        <div className="overlay"></div>
+
+        <Footer />
+      </div>
     </div>
   );
 };
