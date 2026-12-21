@@ -6,6 +6,7 @@ import Footer from "./components/footer/footer";
 import ProjectModal from "./components/projects/ProjectModal";
 import AboutPage from "./pages/about/AboutPage";
 import ExperiencePage from "./pages/experience/ExpereincePage";
+import ContactPage from "./pages/contact/ContactPage";
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/experience" element={<ExperiencePage />} />
             <Route path="/projects" element={<ProjectPage />} />
+            <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </div>
         <ProjectModal />
