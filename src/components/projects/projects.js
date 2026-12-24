@@ -3,7 +3,8 @@ import starexImg from "../../images/starex.jpg";
 import spetsialistImg from "../../images/spetsialist.jpg";
 import cinelogImg from "../../images/cinelog.jpg";
 import paintImg from "../../images/paint.jpg";
-import eatTurkishImg from "../../images/eatTurkish.jpg"
+import eatTurkishImg from "../../images/eatTurkish.jpg";
+import incardImg from "../../images/incard.jpg";
 
 const projects = [
   {
@@ -112,7 +113,7 @@ const projects = [
     id: 6,
     title: "Paint",
     category: "UI / Web Apps",
-    categories: ["UI / Web Apps", "WordPress"],
+    categories: ["UI / Web Apps"],
     year: "2025",
     featured: false,
     img: paintImg,
@@ -129,6 +130,29 @@ const projects = [
     technologies: ["HTML", "JavaScript", "CSS"],
     github: "https://github.com/shokhrukh7oo7/Paint",
     demo: "https://painter-canvas.netlify.app/",
+  },
+  {
+    id: 7,
+    title: "InCard",
+    category: "Vue JS / VITE",
+    categories: ["UI / Web Apps", "Vue JS"],
+    year: "2026",
+    featured: false,
+    img: incardImg,
+    description:
+      "Админ-панель для финансового мониторинга и управления платежами, плательщиками, транзакциями и автоплатежами.",
+    fullDescription:
+      "Веб-приложение (CRM/дашборд) для учёта и контроля финансовых операций. Интерфейс включает сводную аналитику по суммам списаний, отмен и остатков, статистику транзакций за день, виджет активных и завершённых автоплатежей с круговой диаграммой, а также многоуровневую навигацию по разделам погашений, банков, организаций и партнёров.",
+    features: [
+      "Дашборд с ключевыми финансовыми показателями и фильтрацией данных",
+      "Мониторинг транзакций на сегодня (списания, отмены, возвраты)",
+      "Визуализация статистики автоплатежей с помощью круговой диаграммы",
+      "Многоуровневое боковое меню для разделов погашений, системы и партнёрства",
+      "Переключение темы интерфейса и меню профиля пользователя",
+    ],
+    technologies: ["Vue JS", "Vite", "JavaScript", "CSS"],
+    github: "https://github.com/shokhrukh7oo7/inCard",
+    demo: "https://in-card-psi.vercel.app",
   },
 ];
 
