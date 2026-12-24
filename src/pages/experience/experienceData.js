@@ -1,5 +1,5 @@
 export const experienceMetrics = [
-  { label: "Years Experience", value: "4+" },
+  { label: "Years Experience", value: "2+" },
   { label: "Deliveryed Projects", value: "15+" },
   { label: "Core Focus", value: "React & WP" },
   { label: "Localization", value: "EN / UZ / RU" },
@@ -8,7 +8,7 @@ export const experienceMetrics = [
 export const experienceData = [
   {
     id: "exp-1",
-    period: "2023 - Present",
+    period: "2022 - 2023",
     role: "Frontend & Custom WordPress",
     company: "Independent / Freelance & Product Projects",
     accentColor: "#38bdf8",
@@ -21,12 +21,12 @@ export const experienceData = [
   },
   {
     id: "exp-2",
-    period: "2022 — 2023",
+    period: "2023 — 2025",
     role: "Web / Frontend Developer",
     company: "Commercial Web Development",
     accentColor: "#a855f7",
     highlights: [
-      "Converted Figma/PSD designs into pixel-accurate, mobile-first layouts using semantic HTML5, CSS Grid, and Flexbox.",
+      "Converted Figma designs into pixel-accurate, mobile-first layouts using semantic HTML5, CSS Grid, and Flexbox.",
       "Implemented interactive UI features, modals, sliders, and category filters in vanilla JavaScript and Vue.js.",
       "Performed cross-browser QA, asset optimization, and bug fixing across production websites.",
     ],
