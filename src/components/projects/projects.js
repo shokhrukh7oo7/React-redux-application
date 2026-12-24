@@ -6,6 +6,8 @@ import paintImg from "../../images/paint.jpg";
 import eatTurkishImg from "../../images/eatTurkish.jpg";
 import incardImg from "../../images/incard.jpg";
 import amritexImg from "../../images/amritex.jpg";
+import steamImg from "../../images/steam.jpg";
+import connectorImg from "../../images/connector.jpg";
 
 const projects = [
   {
@@ -176,6 +178,49 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/shokhrukh7oo7/Amirtex-Bioscience",
     demo: "https://amirtex-bioscience.netlify.app/",
+  },
+  {
+    id: 9,
+    title: "STEAM",
+    category: "Corporate Website",
+    categories: ["UI / Web Apps", "WordPress"],
+    year: "2026",
+    featured: false,
+    img: steamImg,
+    description: "Сайт-каталог компании по строительству и эксклюзивной отделке бань, саун и хаммамов «под ключ».",
+    fullDescription:
+      "Коммерческий веб-сайт для компании STEAM, специализирующейся на создании бань, саун и хаммамов. Интерфейс включает интерактивный слайдер на первом экране, выпадающее меню каталога, строку поиска, разделы с услугами, галереей, акциями и формами обратной связи (заказ звонка и заявка).",
+    features: [
+      "Интерактивный слайдер (Hero-секция) с презентацией ключевых услуг",
+      "Кнопка каталога, строка поиска и быстрая навигация по разделам (услуги, галерея, акции)",
+      "Интеграция мессенджеров, телефона и форм обратной связи (заказ звонка, оставить заявку)",
+      "Адаптивный коммерческий дизайн с акцентом на визуальную подачу проектов",
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "WordPress", "PHP"],
+    github: "https://github.com/shokhrukh7oo7/Steam-Wp",
+    demo: "https://steam-wp.netlify.app/",
+  },
+  {
+    id: 10,
+    title: "#connector",
+    category: "Corporate Website",
+    categories: ["UI / Web Apps", "WordPress"],
+    year: "2026",
+    featured: false,
+    img: connectorImg,
+    description:
+      "Корпоративный сайт IT-компании в Ташкенте с презентацией услуг по обслуживанию, аудиту и мониторингу инфраструктуры организаций.",
+    fullDescription:
+      "Многостраничный корпоративный портал для команды IT-специалистов #connector. Интерфейс включает hero-секцию с ключевым предложением, блок преимуществ компании (опыт, ежемесячная отчётность, плановые и срочные выезды, аудит и консультации), выпадающие меню по услугам и решениям, поиск по сайту, переключатель языков и кнопку обратной связи.",
+    features: [
+      "Многоуровневая навигация с выпадающими списками (Услуги, Решения, Клиенты, Фотособытия)",
+      "Встроенный поиск по сайту и мультиязычность (переключатель языка в шапке)",
+      "Блок ключевых преимуществ и показателей компании на главной странице",
+      "Кнопка быстрого перехода к связи с командой и адаптивная корпоративная вёрстка",
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "PHP", "WordPress"],
+    github: "https://github.com/shokhrukh7oo7/connector_wp",
+    demo: "https://c0nnect0r.netlify.app/",
   },
 ];
 
