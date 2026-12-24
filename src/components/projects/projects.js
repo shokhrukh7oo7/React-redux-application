@@ -5,6 +5,7 @@ import cinelogImg from "../../images/cinelog.jpg";
 import paintImg from "../../images/paint.jpg";
 import eatTurkishImg from "../../images/eatTurkish.jpg";
 import incardImg from "../../images/incard.jpg";
+import amritexImg from "../../images/amritex.jpg";
 
 const projects = [
   {
@@ -153,6 +154,28 @@ const projects = [
     technologies: ["Vue JS", "Vite", "JavaScript", "CSS"],
     github: "https://github.com/shokhrukh7oo7/inCard",
     demo: "https://in-card-psi.vercel.app",
+  },
+  {
+    id: 8,
+    title: "Amritex",
+    category: "Corporate Website",
+    categories: ["Corporate", "UI / Web Apps"],
+    year: "2025",
+    featured: false,
+    img: amritexImg,
+    description:
+      "Корпоративный сайт швейцарской биотехнологической компании Amritex с презентацией R&D-направлений в области здоровья людей, животных и растений.",
+    fullDescription:
+      "Минималистичный веб-портал для научно-исследовательской компании Amritex Bioscience, специализирующейся на протеомике. Интерфейс построен вокруг лаконичной презентации компании и трёх интерактивных карточек-разделов (Humans, Animals, Plants), а также включает кнопку входа в личный кабинет и контактную информацию.",
+    features: [
+      "Чистый минималистичный дизайн с акцентом на научный и биотехнологический стиль",
+      "Интерактивная навигация по трём ключевым направлениям: Humans, Animals, Plants",
+      "Блок авторизации (Login) для доступа к закрытым разделам портала",
+      "Компактный одноэкранный макет с удобной подачей информации о компании",
+    ],
+    technologies: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/shokhrukh7oo7/Amirtex-Bioscience",
+    demo: "https://amirtex-bioscience.netlify.app/",
   },
 ];
 
