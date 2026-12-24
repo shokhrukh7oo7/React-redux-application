@@ -8,6 +8,7 @@ import incardImg from "../../images/incard.jpg";
 import amritexImg from "../../images/amritex.jpg";
 import steamImg from "../../images/steam.jpg";
 import connectorImg from "../../images/connector.jpg";
+import authImg from "../../images/create.jpg";
 
 const projects = [
   {
@@ -221,6 +222,28 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "PHP", "WordPress"],
     github: "https://github.com/shokhrukh7oo7/connector_wp",
     demo: "https://c0nnect0r.netlify.app/",
+  },
+  {
+    id: 11,
+    title: "Auth UI / Create Account",
+    category: "React JS",
+    categories: ["React / JS"],
+    year: "2026",
+    featured: false,
+    img: authImg,
+    description:
+      "Современная форма регистрации в тёмной теме с проверкой надёжности пароля, чекбоксом согласия и входом через Google и Apple.",
+    fullDescription:
+      "Интерактивный UI-компонент страницы создания аккаунта в стиле glassmorphism. Интерфейс разделён на две колонки: визуальную часть с объёмной неоновой 3D-графикой и форму регистрации с полями имени, фамилии, email, пароля (с индикатором сложности и требованиями к длине, цифрам и спецсимволам), а также кнопками быстрой авторизации через соцсети.",
+    features: [
+      "Индикатор надёжности пароля (Password Strength) с проверкой длины, цифр и спецсимволов",
+      "Двухколоночный адаптивный макет в тёмной теме с 3D-иллюстрацией",
+      "Поля ввода имени, фамилии, email, скрытия/показа пароля и чекбокс согласия с правилами",
+      "Кнопки быстрой регистрации через Google и Apple",
+    ],
+    technologies: ["React", "CSS", "JavaScript"],
+    github: "https://github.com/shokhrukh7oo7/Create-an-account",
+    demo: "https://create-acc.netlify.app/",
   },
 ];
 
