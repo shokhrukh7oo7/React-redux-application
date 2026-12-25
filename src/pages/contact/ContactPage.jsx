@@ -29,7 +29,7 @@ const ContactPage = () => {
 
     if (!BOT_TOKEN || !CHAT_ID) {
       setStatus("error");
-      setErrorMessage("Не заданы токен бота или chatId.");
+      setErrorMessage("Bot token or chatId not specified.");
       return;
     }
 
@@ -56,14 +56,14 @@ const ContactPage = () => {
       const data = await response.json();
 
       if (!response.ok || !data.ok) {
-        throw new Error(data.description || "Не удалось отправить сообщение.");
+        throw new Error(data.description || "Faild to send message.");
       }
 
       setStatus("success");
       setFormData(INITIAL_FORM);
     } catch (err) {
       setStatus("error");
-      setErrorMessage(err.message || "Ошибка сети при отправке.");
+      setErrorMessage(err.message || "Network error during sending.");
     }
   };
 
@@ -169,7 +169,7 @@ const ContactPage = () => {
             {status === "sending" ? "Sending..." : "Send Message"}
           </button>
 
-          {status === "success" && <p className="form-status form-status--success">Сообщение отправлено в Telegram.</p>}
+          {status === "success" && <p className="form-status form-status--success">Message sent to Telegram.</p>}
 
           {status === "error" && <p className="form-status form-status--error">{errorMessage}</p>}
         </form>
